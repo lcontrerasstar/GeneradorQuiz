@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.generadordequiz" />
+                  <option name="mobileSdkAppId" value="1:248927937602:android:7ea18968604edd485079db" />
+                  <option name="projectId" value="generadorquiz-dcbe5" />
+                  <option name="projectNumber" value="248927937602" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

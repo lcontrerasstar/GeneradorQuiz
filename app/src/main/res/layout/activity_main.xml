@@ -80,7 +80,8 @@
         app:layout_constraintTop_toBottomOf="@id/chkRecordarme"
         app:layout_constraintStart_toStartOf="@id/edtClave"
         app:layout_constraintEnd_toEndOf="@id/edtClave"
-        app:layout_constraintWidth_max="488dp"/>
+        app:layout_constraintWidth_max="488dp"
+        android:onClick="onClickIngresar"/>
 
     <TextView
         android:id="@+id/txtIrRegistro"
@@ -91,6 +92,7 @@
         android:textSize="14sp"
         app:layout_constraintTop_toBottomOf="@id/btnIngresar"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        android:onClick="onClickRegistro"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

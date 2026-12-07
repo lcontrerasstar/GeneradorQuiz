@@ -28,15 +28,17 @@
     <string name="desc_btn_agregar">Agregar quiz</string>
     <string name="desc_btn_salir">Cerrar sesión</string>
     <string name="desc_icono_quiz">Ícono del quiz</string>
-    <string name="btn_jugar">Jugar</string>
     <string name="quiz1_titulo">Historia de Chile</string>
-    <string name="quiz1_info">10 preguntas · Fácil</string>
     <string name="quiz2_titulo">Capitales del mundo</string>
-    <string name="quiz2_info">15 preguntas · Intermedio</string>
     <string name="quiz3_titulo">Kotlin básico</string>
-    <string name="quiz3_info">8 preguntas · Difícil</string>
     <string name="quiz4_titulo">Sistema solar</string>
-    <string name="quiz4_info">12 preguntas · Fácil</string>
+    <string name="quiz5_titulo">Tabla periódica</string>
+    <string name="quiz6_titulo">Países de Sudamérica</string>
+    <string name="btn_mas_uno">+1</string>
+    <string name="fmt_info_fila">%1$s · %2$d preguntas</string>
+    <string name="fmt_veces_jugado">Jugado %1$d veces</string>
+    <string name="ejemplo_info_fila">Historia · 10 preguntas</string>
+    <string name="ejemplo_veces_fila">Jugado 3 veces</string>
 
     <!-- Agregar -->
     <string name="titulo_agregar">Nuevo quiz</string>
@@ -74,4 +76,34 @@
     <string name="btn_generar_ia">Generar quiz</string>
     <string name="lbl_respuesta_ia">Quiz generado</string>
     <string name="respuesta_ejemplo_ia">Quiz: Revolución francesa\n\n1. ¿En qué año comenzó la Revolución francesa?\nA) 1689  B) 1789 ✔  C) 1815  D) 1848\n\n2. ¿Qué edificio fue tomado el 14 de julio?\nA) Versalles  B) Louvre  C) La Bastilla ✔  D) Notre Dame\n\n3. ¿Qué documento se aprobó en 1789?\nA) Declaración de los Derechos del Hombre ✔  B) Carta Magna  C) Código Civil  D) Constitución de 1791</string>
+
+    <!-- Detalle: textos con datos recibidos por el Intent -->
+    <string name="fmt_categoria">Categoría: %1$s</string>
+    <string name="fmt_dificultad">Dificultad: %1$s</string>
+    <string name="fmt_preguntas">%1$d preguntas</string>
+    <string name="msg_jugar">El juego se habilita en la unidad 3</string>
+    <string name="msg_editar">Editar %1$s</string>
+    <string name="msg_eliminado">Quiz %1$s eliminado</string>
+
+    <!-- Validaciones -->
+    <string name="err_correo_vacio">Ingresa tu correo</string>
+    <string name="err_correo_invalido">El correo no es válido</string>
+    <string name="err_clave_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="err_nombre_vacio">Ingresa tu nombre de usuario</string>
+    <string name="err_claves_distintas">Las contraseñas no coinciden</string>
+    <string name="err_terminos">Debes aceptar los términos y condiciones</string>
+    <string name="err_correo_existe">Este correo ya tiene una cuenta</string>
+    <string name="err_titulo_vacio">Ingresa el título del quiz</string>
+    <string name="err_tema_vacio">Escribe un tema para el quiz</string>
+
+    <!-- Mensajes de Firebase -->
+    <string name="msg_bienvenida">Bienvenido, %1$s</string>
+    <string name="msg_login_error">Correo o contraseña incorrectos</string>
+    <string name="msg_cuenta_creada">Cuenta creada: %1$s (%2$s)</string>
+    <string name="msg_registro_error">No se pudo crear la cuenta: %1$s</string>
+    <string name="msg_sesion_cerrada">Sesión cerrada</string>
+
+    <!-- Agregar e IA -->
+    <string name="msg_quiz_guardado">Quiz guardado: %1$s en %2$s</string>
+    <string name="fmt_respuesta_ia">Quiz: %1$s (%2$s)\n\n1. ¿Cuál es la idea principal de %1$s?\nA) Opción 1  B) Opción 2 ✔  C) Opción 3  D) Opción 4\n\n2. ¿Qué concepto se relaciona con %1$s?\nA) Concepto A ✔  B) Concepto B  C) Concepto C  D) Concepto D\n\n3. ¿Qué afirmación sobre %1$s es correcta?\nA) Afirmación 1  B) Afirmación 2  C) Afirmación 3 ✔  D) Afirmación 4\n\n(Respuesta de ejemplo: Gemini se conecta en la unidad 3)</string>
 </resources>

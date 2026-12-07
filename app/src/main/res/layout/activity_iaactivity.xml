@@ -29,7 +29,8 @@
             android:layout_height="48dp"
             android:background="@android:color/transparent"
             android:contentDescription="@string/desc_btn_volver"
-            android:src="@android:drawable/ic_menu_close_clear_cancel" />
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:onClick="onClickVolver" />
     </LinearLayout>
 
     <!-- Contenido -->
@@ -79,7 +80,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="@string/btn_generar_ia" />
+            android:text="@string/btn_generar_ia"
+            android:onClick="onClickGenerar" />
 
         <TextView
             android:id="@+id/txtLblRespuestaIA"

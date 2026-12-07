@@ -116,7 +116,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="@string/btn_crear_cuenta" />
+            android:text="@string/btn_crear_cuenta"
+            android:onClick="onClickCrearCuenta" />
 
         <TextView
             android:id="@+id/txtIrLogin"
@@ -127,6 +128,7 @@
             android:minHeight="48dp"
             android:gravity="center"
             android:text="@string/txt_ir_login"
-            android:textColor="?attr/colorPrimary" />
+            android:textColor="?attr/colorPrimary"
+            android:onClick="onClickIngresa"/>
     </LinearLayout>
 </ScrollView>
