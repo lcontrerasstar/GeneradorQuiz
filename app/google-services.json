@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248927937602",
+    "project_id": "generadorquiz-dcbe5",
+    "storage_bucket": "generadorquiz-dcbe5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248927937602:android:7ea18968604edd485079db",
+        "android_client_info": {
+          "package_name": "com.example.generadordequiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB22fG7jCizt5Qo5YN7zohGZrUFz6OtZNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

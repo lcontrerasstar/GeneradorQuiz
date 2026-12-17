@@ -3,6 +3,8 @@ package com.example.generadordequiz
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import android.widget.ImageButton
+import android.widget.LinearLayout
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -11,6 +13,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 class ListaActivity : AppCompatActivity() {
 
@@ -24,28 +27,64 @@ class ListaActivity : AppCompatActivity() {
             insets
         }
 
-        // Datos de ejemplo escritos en el código.
-        val quizzes = mutableListOf(
-            Quiz(getString(R.string.quiz1_titulo), "Historia", "Fácil", 10, 3),
-            Quiz(getString(R.string.quiz2_titulo), "Geografía", "Intermedio", 15, 1),
-            Quiz(getString(R.string.quiz3_titulo), "Programación", "Difícil", 8, 5),
-            Quiz(getString(R.string.quiz4_titulo), "Ciencias", "Fácil", 12, 0),
-            Quiz(getString(R.string.quiz5_titulo), "Ciencias", "Intermedio", 20, 2),
-            Quiz(getString(R.string.quiz6_titulo), "Geografía", "Fácil", 12, 4)
-        )
+        // Las filas se ordenan una debajo de otra.
+        val rvApuntes = findViewById<RecyclerView>(R.id.rvApuntes)
+        rvApuntes.layoutManager = LinearLayoutManager(this)
+    }
 
-        // El RecyclerView muestra las filas una debajo de otra con el adaptador.
-        val rvQuizzes = findViewById<RecyclerView>(R.id.rvQuizzes)
-        rvQuizzes.layoutManager = LinearLayoutManager(this)
-        rvQuizzes.adapter = QuizAdapter(quizzes) { quiz ->
-            // Al tocar una fila, envía sus datos al Detalle.
-            val intent = Intent(this, DetalleActivity::class.java)
-            intent.putExtra("titulo", quiz.titulo)
-            intent.putExtra("categoria", quiz.categoria)
-            intent.putExtra("dificultad", quiz.dificultad)
-            intent.putExtra("preguntas", quiz.preguntas)
-            intent.putExtra("vecesJugado", quiz.vecesJugado)
-            startActivity(intent)
+    // onResume se ejecuta cada vez que la Lista vuelve a verse:
+    // así, al volver del formulario o del Detalle, la lista se lee de nuevo.
+    override fun onResume() {
+        super.onResume()
+        cargarApuntes()
+    }
+
+    // Lee los apuntes de la cuenta en Firestore, ordenados por título, y arma la lista.
+    fun cargarApuntes() {
+        mostrarCarga(true)
+        val uid = FirebaseAuth.getInstance().currentUser!!.uid
+        val db = FirebaseFirestore.getInstance()
+        db.collection("usuarios").document(uid).collection("apuntes")
+            .orderBy("titulo")
+            .get()
+            .addOnCompleteListener(this) { entregado ->
+                mostrarCarga(false)
+                if (entregado.isSuccessful) {
+                    val apuntes = mutableListOf<Apunte>()
+                    for (documento in entregado.result) {
+                        val apunte = Apunte(
+                            documento.id,
+                            documento.getString("ramo") ?: "",
+                            documento.getString("titulo") ?: "",
+                            (documento.getLong("vecesRepasado") ?: 0L).toInt()
+                        )
+                        apuntes.add(apunte)
+                    }
+                    val rvApuntes = findViewById<RecyclerView>(R.id.rvApuntes)
+                    rvApuntes.adapter = ApunteAdapter(apuntes)
+                } else {
+                    Toast.makeText(this, getString(R.string.msg_lista_error, entregado.exception?.message), Toast.LENGTH_LONG).show()
+                }
+            }
+    }
+
+    // Mientras carga: muestra el indicador, oculta la lista y desactiva los botones de la barra,
+    // para que no se pueda tocar nada hasta que Firestore responda.
+    fun mostrarCarga(cargando: Boolean) {
+        val layCargando = findViewById<LinearLayout>(R.id.layCargando)
+        val rvApuntes = findViewById<RecyclerView>(R.id.rvApuntes)
+        if (cargando) {
+            layCargando.visibility = View.VISIBLE
+            rvApuntes.visibility = View.INVISIBLE
+        } else {
+            layCargando.visibility = View.GONE
+            rvApuntes.visibility = View.VISIBLE
+        }
+        val botones = listOf(R.id.btnIA, R.id.btnAgregar, R.id.btnSalir)
+        for (id in botones) {
+            val boton = findViewById<ImageButton>(id)
+            boton.isEnabled = !cargando
+            boton.alpha = if (cargando) 0.4f else 1f
         }
     }
 

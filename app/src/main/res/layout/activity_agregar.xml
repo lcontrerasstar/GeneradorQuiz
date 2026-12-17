@@ -19,6 +19,15 @@
             android:layout_height="wrap_content"
             android:text="@string/titulo_agregar" />
 
+        <!-- Abre el formulario que guarda un apunte en Firestore -->
+        <Button
+            android:id="@+id/btnNuevoApunte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/btn_nuevo_apunte"
+            android:onClick="onClickNuevoApunte" />
+
         <EditText
             android:id="@+id/edtTituloQuiz"
             android:layout_width="match_parent"

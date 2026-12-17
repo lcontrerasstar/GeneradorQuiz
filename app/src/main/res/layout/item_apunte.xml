@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Una fila de la lista: el adaptador la repite por cada apunte guardado en Firestore -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp">
+
+    <ImageView
+        android:id="@+id/imgApunteFila"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@drawable/ic_logo_quiz"
+        android:contentDescription="@string/desc_icono_quiz" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtTituloFila"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="@string/ejemplo_titulo_fila" />
+
+        <TextView
+            android:id="@+id/txtRamoFila"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            tools:text="@string/ejemplo_ramo_fila" />
+
+        <TextView
+            android:id="@+id/txtVecesFila"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="14sp"
+            tools:text="@string/ejemplo_veces_fila" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnMasUnoFila"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_mas_uno" />
+</LinearLayout>

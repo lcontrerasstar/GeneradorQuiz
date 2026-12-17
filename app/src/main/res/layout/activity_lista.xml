@@ -51,13 +51,45 @@
             android:onClick="onClickSalir" />
     </LinearLayout>
 
-    <!-- Lista de quizzes: se arma sola con el adaptador -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvQuizzes"
+    <!-- Zona de la lista: el RecyclerView y, encima, el indicador de carga -->
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:paddingHorizontal="16dp"
-        android:clipToPadding="false"
-        tools:listitem="@layout/item_quiz" />
+        android:layout_weight="1">
+
+        <!-- Lista de apuntes: se llena con lo que llega de Firestore -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvApuntes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="16dp"
+            android:clipToPadding="false"
+            tools:listitem="@layout/item_apunte" />
+
+        <!-- Indicador de carga: se ve mientras Firestore responde -->
+        <LinearLayout
+            android:id="@+id/layCargando"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ProgressBar
+                android:id="@+id/prgCargando"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:indeterminate="true" />
+
+            <TextView
+                android:id="@+id/txtCargando"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/txt_cargando_apuntes"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </FrameLayout>
 </LinearLayout>

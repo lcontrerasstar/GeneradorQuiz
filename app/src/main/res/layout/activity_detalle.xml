@@ -25,56 +25,26 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="@string/quiz1_titulo"
+            tools:text="@string/ejemplo_titulo_detalle"
             android:textSize="26sp"
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/txtCategoriaDetalle"
+            android:id="@+id/txtRamoDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="@string/det_categoria"
+            tools:text="@string/ejemplo_ramo_fila"
             android:textSize="16sp" />
 
         <TextView
-            android:id="@+id/txtDificultadDetalle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/det_dificultad"
-            android:textSize="16sp" />
-
-        <TextView
-            android:id="@+id/txtPreguntasDetalle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/det_preguntas"
-            android:textSize="16sp" />
-
-        <TextView
-            android:id="@+id/txtPuntajeDetalle"
+            android:id="@+id/txtVecesDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="@string/det_mejor_puntaje"
+            tools:text="@string/ejemplo_veces_fila"
             android:textSize="18sp"
             android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/txtLblEjemplo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:text="@string/det_lbl_ejemplo"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/txtPreguntaEjemplo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/det_pregunta_ejemplo"
-            android:textSize="16sp" />
 
         <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/swFavoritoDetalle"

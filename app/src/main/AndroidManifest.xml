@@ -13,6 +13,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.GeneradorDeQuiz">
         <activity
+            android:name=".TerminosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NuevoApunteActivity"
+            android:exported="false" />
+        <activity
             android:name=".IAActivity"
             android:exported="false" />
         <activity
@@ -38,4 +44,4 @@
         </activity>
     </application>
 
-</manifest>
+</manifest>

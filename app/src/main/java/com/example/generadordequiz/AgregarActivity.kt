@@ -1,5 +1,6 @@
 package com.example.generadordequiz
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.EditText
@@ -20,6 +21,12 @@ class AgregarActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+    }
+
+    // Agregar apunte: abre el formulario que guarda en Firestore.
+    fun onClickNuevoApunte(view: View) {
+        val intent = Intent(this, NuevoApunteActivity::class.java)
+        startActivity(intent)
     }
 
     // Cancelar: vuelve a la Lista.
