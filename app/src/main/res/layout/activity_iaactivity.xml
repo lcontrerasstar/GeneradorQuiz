@@ -60,21 +60,6 @@
             android:minLines="2"
             android:importantForAutofill="no" />
 
-        <TextView
-            android:id="@+id/txtLblCantidadIA"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/lbl_cantidad_ia"
-            android:textStyle="bold" />
-
-        <Spinner
-            android:id="@+id/spnCantidadIA"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:entries="@array/cantidades_ia" />
-
         <Button
             android:id="@+id/btnGenerarIA"
             android:layout_width="match_parent"
@@ -104,7 +89,7 @@
                 android:id="@+id/txtRespuestaIA"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/respuesta_ejemplo_ia"
+                tools:text="@string/respuesta_ejemplo_ia"
                 android:textSize="16sp" />
         </ScrollView>
     </LinearLayout>

@@ -19,10 +19,4 @@
         <item>Alternativa C</item>
         <item>Alternativa D</item>
     </string-array>
-
-    <string-array name="cantidades_ia">
-        <item>5 preguntas</item>
-        <item>10 preguntas</item>
-        <item>15 preguntas</item>
-    </string-array>
-</resources>
+</resources>

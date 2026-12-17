@@ -22,23 +22,18 @@
     <string name="btn_crear_cuenta">Crear cuenta</string>
     <string name="txt_ir_login">¿Ya tienes cuenta? Ingresa</string>
 
-    <!-- Lista -->
-    <string name="titulo_lista">Mis Quizzes</string>
+    <!-- Lista: los apuntes vienen de Firestore -->
+    <string name="titulo_lista">Mis apuntes</string>
+    <string name="desc_btn_agregar">Agregar apunte</string>
+    <string name="desc_icono_quiz">Ícono del apunte</string>
+    <string name="fmt_veces_repasado">Repasado %1$d veces</string>
+    <string name="ejemplo_titulo_fila">Revolución francesa</string>
+    <string name="ejemplo_ramo_fila">Historia</string>
+    <string name="ejemplo_veces_fila">Repasado 2 veces</string>
+    <string name="msg_lista_error">No se pudieron leer los apuntes: %1$s</string>
     <string name="desc_btn_ia">Generar quiz con IA</string>
-    <string name="desc_btn_agregar">Agregar quiz</string>
     <string name="desc_btn_salir">Cerrar sesión</string>
-    <string name="desc_icono_quiz">Ícono del quiz</string>
-    <string name="quiz1_titulo">Historia de Chile</string>
-    <string name="quiz2_titulo">Capitales del mundo</string>
-    <string name="quiz3_titulo">Kotlin básico</string>
-    <string name="quiz4_titulo">Sistema solar</string>
-    <string name="quiz5_titulo">Tabla periódica</string>
-    <string name="quiz6_titulo">Países de Sudamérica</string>
     <string name="btn_mas_uno">+1</string>
-    <string name="fmt_info_fila">%1$s · %2$d preguntas</string>
-    <string name="fmt_veces_jugado">Jugado %1$d veces</string>
-    <string name="ejemplo_info_fila">Historia · 10 preguntas</string>
-    <string name="ejemplo_veces_fila">Jugado 3 veces</string>
 
     <!-- Agregar -->
     <string name="titulo_agregar">Nuevo quiz</string>
@@ -56,34 +51,64 @@
     <string name="btn_cancelar">Cancelar</string>
 
     <!-- Detalle -->
-    <string name="det_categoria">Categoría: Historia</string>
-    <string name="det_dificultad">Dificultad: Fácil</string>
-    <string name="det_preguntas">10 preguntas</string>
-    <string name="det_mejor_puntaje">Mejor puntaje: 8 de 10</string>
-    <string name="det_lbl_ejemplo">Pregunta de ejemplo</string>
-    <string name="det_pregunta_ejemplo">¿En qué año se fundó Santiago?\n\nA) 1536\nB) 1541 ✔\nC) 1810\nD) 1818</string>
+    <string name="ejemplo_titulo_detalle">Revolución francesa</string>
+    <string name="fmt_ramo">Ramo: %1$s</string>
+    <string name="btn_jugar_quiz">Generar pregunta con IA</string>
+    <string name="msg_eliminado">Apunte %1$s eliminado</string>
+    <string name="msg_eliminar_error">No se pudo eliminar: %1$s</string>
     <string name="sw_favorito">Marcar como favorito</string>
-    <string name="btn_jugar_quiz">Jugar quiz</string>
     <string name="btn_editar">Editar</string>
     <string name="btn_eliminar">Eliminar</string>
 
-    <!-- IA -->
-    <string name="titulo_ia">Quiz con IA</string>
-    <string name="desc_btn_volver">Volver a la lista</string>
-    <string name="lbl_tema_ia">¿Sobre qué tema quieres un quiz?</string>
-    <string name="hint_tema_ia">Ej: Revolución francesa para 4° medio</string>
-    <string name="lbl_cantidad_ia">Cantidad de preguntas</string>
-    <string name="btn_generar_ia">Generar quiz</string>
-    <string name="lbl_respuesta_ia">Quiz generado</string>
-    <string name="respuesta_ejemplo_ia">Quiz: Revolución francesa\n\n1. ¿En qué año comenzó la Revolución francesa?\nA) 1689  B) 1789 ✔  C) 1815  D) 1848\n\n2. ¿Qué edificio fue tomado el 14 de julio?\nA) Versalles  B) Louvre  C) La Bastilla ✔  D) Notre Dame\n\n3. ¿Qué documento se aprobó en 1789?\nA) Declaración de los Derechos del Hombre ✔  B) Carta Magna  C) Código Civil  D) Constitución de 1791</string>
+    <!-- Nuevo apunte (formulario que guarda en Firestore) -->
+    <string name="btn_nuevo_apunte">Agregar apunte</string>
+    <string name="titulo_nuevo_apunte">Nuevo apunte</string>
+    <string name="hint_ramo">Ramo (ej: Historia)</string>
+    <string name="hint_titulo_apunte">Título del apunte (ej: Revolución francesa)</string>
+    <string name="btn_guardar_apunte">Guardar</string>
+    <string name="err_ramo_vacio">Escribe el ramo</string>
+    <string name="err_titulo_apunte_vacio">Escribe el título del apunte</string>
+    <string name="msg_apunte_guardado">Apunte guardado</string>
+    <string name="msg_apunte_error">No se pudo guardar: %1$s</string>
+    <string name="titulo_editar_apunte">Editar apunte</string>
+    <string name="msg_apunte_actualizado">Apunte actualizado</string>
 
-    <!-- Detalle: textos con datos recibidos por el Intent -->
-    <string name="fmt_categoria">Categoría: %1$s</string>
-    <string name="fmt_dificultad">Dificultad: %1$s</string>
-    <string name="fmt_preguntas">%1$d preguntas</string>
-    <string name="msg_jugar">El juego se habilita en la unidad 3</string>
-    <string name="msg_editar">Editar %1$s</string>
-    <string name="msg_eliminado">Quiz %1$s eliminado</string>
+    <!-- IA -->
+    <string name="titulo_ia">Pregunta con IA</string>
+    <string name="lbl_tema_ia">¿Qué quieres repasar?</string>
+    <string name="hint_tema_ia">Ej: algo de historia, o el apunte más difícil</string>
+    <string name="btn_generar_ia">Generar pregunta</string>
+    <string name="lbl_respuesta_ia">Tu pregunta</string>
+    <string name="respuesta_ejemplo_ia">¿En qué año comenzó la Revolución francesa?
+
+A) 1689
+B) 1789
+C) 1815
+D) 1848
+
+Respuesta correcta: B</string>
+    <string name="err_tema_vacio">Escribe qué quieres repasar</string>
+    <string name="ia_leyendo">Leyendo tus apuntes guardados…</string>
+    <string name="ia_pensando">Gemini está armando tu pregunta…</string>
+    <string name="ia_sin_apuntes">Aún no tienes apuntes guardados. Agrega algunos desde el botón + de la lista.</string>
+    <string name="ia_error">No se pudo generar la pregunta: %1$s</string>
+    <string name="ia_modelo" translatable="false">gemini-3.5-flash-lite</string>
+    <string name="ia_instruccion">Eres un asistente que crea preguntas de repaso. La persona quiere repasar esto: %1$s.
+
+Estos son sus apuntes guardados (ramo y título):
+%2$s
+Elige el apunte que mejor calce con lo que pidió, usando SOLO apuntes de esa lista, y crea UNA pregunta de opción múltiple sobre su tema. Escribe primero el nombre del apunte elegido, luego la pregunta y 4 alternativas en líneas separadas, marcadas A), B), C) y D), con una sola correcta. Al final escribe una línea que diga cuál es la respuesta correcta. Responde en español, con lenguaje respetuoso y sin asteriscos ni otro formato Markdown.</string>
+    <string name="desc_btn_volver">Volver a la lista</string>
+
+
+    <!-- Términos y condiciones -->
+    <string name="link_terminos"><u>Leer términos y condiciones</u></string>
+    <string name="titulo_terminos">Términos y condiciones</string>
+    <string name="texto_terminos">Generador de Quiz es una aplicación de pruebas que guarda en la nube los datos necesarios para iniciar sesión y los apuntes que registres.\n\nSe espera que uses datos ficticios: no ingreses tu nombre real, tu correo personal, tu RUT, tu teléfono ni otros datos personales.\n\nEsta aplicación tiene fines estudiantiles y forma parte de la Evaluación Sumativa 3 del ramo Aplicaciones Móviles para IoT de INACAP.</string>
+    <string name="btn_volver_terminos">Volver</string>
+
+    <!-- Lista: carga -->
+    <string name="txt_cargando_apuntes">Cargando tus apuntes…</string>
 
     <!-- Validaciones -->
     <string name="err_correo_vacio">Ingresa tu correo</string>
@@ -94,7 +119,6 @@
     <string name="err_terminos">Debes aceptar los términos y condiciones</string>
     <string name="err_correo_existe">Este correo ya tiene una cuenta</string>
     <string name="err_titulo_vacio">Ingresa el título del quiz</string>
-    <string name="err_tema_vacio">Escribe un tema para el quiz</string>
 
     <!-- Mensajes de Firebase -->
     <string name="msg_bienvenida">Bienvenido, %1$s</string>
@@ -105,5 +129,4 @@
 
     <!-- Agregar e IA -->
     <string name="msg_quiz_guardado">Quiz guardado: %1$s en %2$s</string>
-    <string name="fmt_respuesta_ia">Quiz: %1$s (%2$s)\n\n1. ¿Cuál es la idea principal de %1$s?\nA) Opción 1  B) Opción 2 ✔  C) Opción 3  D) Opción 4\n\n2. ¿Qué concepto se relaciona con %1$s?\nA) Concepto A ✔  B) Concepto B  C) Concepto C  D) Concepto D\n\n3. ¿Qué afirmación sobre %1$s es correcta?\nA) Afirmación 1  B) Afirmación 2  C) Afirmación 3 ✔  D) Afirmación 4\n\n(Respuesta de ejemplo: Gemini se conecta en la unidad 3)</string>
 </resources>
