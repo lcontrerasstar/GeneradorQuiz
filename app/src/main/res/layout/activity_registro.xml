@@ -104,11 +104,22 @@
                 android:text="@string/rb_entretencion" />
         </RadioGroup>
 
+        <!-- Link que abre la pantalla de Términos y condiciones -->
+        <TextView
+            android:id="@+id/txtVerTerminos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:text="@string/link_terminos"
+            android:textColor="?attr/colorPrimary"
+            android:onClick="onClickVerTerminos" />
+
         <CheckBox
             android:id="@+id/chkTerminosRegistro"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
             android:text="@string/chk_terminos" />
 
         <Button

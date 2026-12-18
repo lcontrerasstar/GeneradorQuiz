@@ -1,5 +1,6 @@
 package com.example.generadordequiz
 
+import android.content.Intent
 import android.os.Bundle
 import android.util.Patterns
 import android.view.View
@@ -29,6 +30,12 @@ class RegistroActivity : AppCompatActivity() {
             insets
         }
         auth = FirebaseAuth.getInstance()
+    }
+
+    // Link "Leer términos y condiciones": abre la pantalla de Términos.
+    fun onClickVerTerminos(view: View) {
+        val intent = Intent(this, TerminosActivity::class.java)
+        startActivity(intent)
     }
 
     // Texto "¿Ya tienes cuenta? Ingresa": cierra el Registro y vuelve al Login.
